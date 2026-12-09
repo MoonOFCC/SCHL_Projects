@@ -1,2 +1,2 @@
-Participantes: ____, Alexis, Rafael, Celeste
+Participantes: ____, Alexis, Rafael, Celeste \n
 Desafios Realizados: 1 *
