@@ -1,0 +1,17 @@
+id;marca;modelo;processador;discoGB;grau;preco;stock;estado
+DK-001;HP;EliteDesk 800 G3 SFF;i5-6500;256;A;179;4;Pronto
+DK-002;Dell;OptiPlex 7050 SFF;i7-7700;512;B;249;2;Pronto
+DK-003;Lenovo;ThinkCentre M710q;i5-7400T;256;A;169;3;Por testar
+DK-004;HP;EliteDesk 800 G4 Mini;i5-8500T;256;B;219;1;Pronto
+DK-005;Dell;OptiPlex 3060 Micro;i3-8100T;128;C;119;5;Pronto
+DK-006;Lenovo;ThinkCentre M720s;i5-8400;512;A;229;2;Por testar
+DK-007;Fujitsu;Esprimo D757;i5-7500;256;C;139;0;Pronto
+DK-008;HP;ProDesk 600 G3 SFF;i5-6500;500;B;149;3;Pronto
+DK-009;Lenovo;ThinkCentre M920q;i7-8700T;512;A;319;1;Por testar
+DK-010;Dell;OptiPlex 5060 SFF;i5-8500;256;B;199;2;Pronto
+DK-011;HP;Z240 Workstation;Xeon E3-1245;1000;B;289;1;Por testar
+DK-012;Dell;OptiPlex 7060 Micro;i7-8700T;512;A;299;0;Pronto
+DK-013;Lenovo;ThinkCentre M700;i3-6100;128;C;99;6;Pronto
+DK-014;HP;EliteDesk 705 G4;Ryzen 5 2400G;256;B;189;2;Por testar
+DK-015;Dell;OptiPlex 3070 SFF;i5-9500;512;A;259;3;Pronto
+DK-016;Fujitsu;Esprimo Q957;i5-7500T;256;C;149;1;Por testar
